@@ -1,0 +1,17 @@
+name: py314_fuzhou_15walking_catchment
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - matplotlib
+  - numpy
+  - rasterio
+  - geopandas
+  - scikit-learn
+  - tqdm
+  - numba
+  - jupyter
+  - ipykernel
+  - pip
+  # `google.colab` is a Colab-specific import used for Drive mounting.
+  # It is not included here because local notebook runs typically do not need it.

@@ -1,0 +1,61 @@
+{
+  "city_id": 23,
+  "shape_medoid_definition": "Nearest real origin to the centroid in shape-only feature space, excluding origin coordinates.",
+  "feature_components_for_shape_medoid": [
+    "log(area)",
+    "log1p(radial_variance)",
+    "axis_ratio",
+    "orientation_cos2",
+    "orientation_sin2",
+    "centroid_x_norm",
+    "centroid_y_norm",
+    "sector_variance"
+  ],
+  "outputs": {
+    "minibatchkmeans_shape_medoids_map": "F:\\GlobalReachableArea\\city_23_minibatchkmeans_shape_medoids_map.png",
+    "fullcity_shape_medoid_map": "F:\\GlobalReachableArea\\city_23_fullcity_shape_medoid_map.png",
+    "summary_json": "F:\\GlobalReachableArea\\city_23_shape_medoid_comparison.json"
+  },
+  "minibatchkmeans_shape_medoids": [
+    {
+      "cluster_id": 0,
+      "cell_count": 212333,
+      "cell_share": 0.5818314841658468,
+      "shape_medoid_idx": 143771,
+      "shape_medoid_row": 522,
+      "shape_medoid_col": 912,
+      "shape_medoid_x": 730470.0331748921,
+      "shape_medoid_y": 2886945.9706834145,
+      "shape_medoid_eq_radius_km": 0.6664393544197083,
+      "shape_medoid_radial_std_km": 0.0937063544236729,
+      "shape_medoid_axis_ratio": 1.2167351245880127,
+      "bbox_width_km": 25.86261010903085,
+      "bbox_height_km": 20.17394586831052
+    },
+    {
+      "cluster_id": 1,
+      "cell_count": 152606,
+      "cell_share": 0.4181685158341531,
+      "shape_medoid_idx": 331390,
+      "shape_medoid_row": 863,
+      "shape_medoid_col": 1404,
+      "shape_medoid_x": 744122.8273526208,
+      "shape_medoid_y": 2877483.3633366553,
+      "shape_medoid_eq_radius_km": 0.339775413274765,
+      "shape_medoid_radial_std_km": 0.21507698476359577,
+      "shape_medoid_axis_ratio": 3.8614792823791504,
+      "bbox_width_km": 39.2101588884769,
+      "bbox_height_km": 21.644673696399202
+    }
+  ],
+  "fullcity_shape_medoid": {
+    "shape_medoid_idx": 331390,
+    "shape_medoid_row": 863,
+    "shape_medoid_col": 1404,
+    "shape_medoid_x": 744122.8273526208,
+    "shape_medoid_y": 2877483.3633366553,
+    "shape_medoid_eq_radius_km": 0.339775413274765,
+    "shape_medoid_radial_std_km": 0.21507698476359577,
+    "shape_medoid_axis_ratio": 3.8614792823791504
+  }
+}

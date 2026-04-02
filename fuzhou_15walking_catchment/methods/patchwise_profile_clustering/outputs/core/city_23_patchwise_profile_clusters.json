@@ -1,0 +1,83 @@
+{
+  "city_id": 23,
+  "method_summary": "Contiguous small patches were built first, then clustered using weighted area, normalized radial profiles, softened axis ratio, and light coordinate regularization.",
+  "feature_changes": {
+    "area_weight": 1.8,
+    "normalized_radial_profile": "72-bin profile normalized by mean radial reach, reduced with PCA",
+    "axis_ratio_treatment": "Direct axis_ratio replaced by log1p(min(axis_ratio, q98)-1) to downweight extremes"
+  },
+  "patching": {
+    "patch_block_size_cells": 20,
+    "patch_min_cells": 6,
+    "patch_count": 1148
+  },
+  "clustering": {
+    "candidate_k_results": [
+      {
+        "k": 2,
+        "silhouette": 0.23877038061618805,
+        "min_cluster_share": 0.26393728222996515
+      },
+      {
+        "k": 3,
+        "silhouette": 0.2267187088727951,
+        "min_cluster_share": 0.009581881533101045
+      },
+      {
+        "k": 4,
+        "silhouette": 0.14935873448848724,
+        "min_cluster_share": 0.009581881533101045
+      },
+      {
+        "k": 5,
+        "silhouette": 0.14308282732963562,
+        "min_cluster_share": 0.009581881533101045
+      }
+    ],
+    "selected_k": 2,
+    "profile_pca_components": 4,
+    "patch_smoothing_iterations": 2,
+    "patch_smoothing_threshold": 0.62
+  },
+  "outputs": {
+    "summary_json": "F:\\GlobalReachableArea\\city_23_patchwise_profile_clusters.json",
+    "partition_tif": "F:\\GlobalReachableArea\\city_23_patchwise_profile_partitions.tif",
+    "map_png": "F:\\GlobalReachableArea\\city_23_patchwise_profile_clusters_map.png"
+  },
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "patch_count": 1031,
+      "cell_count": 344327,
+      "cell_share": 0.9435193278876743,
+      "mean_equivalent_radius_km": 0.599258450041944,
+      "mean_radial_std_km": 0.13072350689930534,
+      "shape_medoid_row": 426,
+      "shape_medoid_col": 816,
+      "shape_medoid_x": 727806.0733353352,
+      "shape_medoid_y": 2889609.9305229713,
+      "shape_medoid_eq_radius_km": 0.6355651617050171,
+      "shape_medoid_radial_std_km": 0.08165823823163068,
+      "shape_medoid_axis_ratio": 1.0654516220092773,
+      "bbox_width_km": 38.21117394864315,
+      "bbox_height_km": 21.616924114737195
+    },
+    {
+      "cluster_id": 1,
+      "patch_count": 117,
+      "cell_count": 20612,
+      "cell_share": 0.056480672112325624,
+      "mean_equivalent_radius_km": 0.5699871001004119,
+      "mean_radial_std_km": 0.23950720644552523,
+      "shape_medoid_row": 611,
+      "shape_medoid_col": 813,
+      "shape_medoid_x": 727722.8245903491,
+      "shape_medoid_y": 2884476.257915492,
+      "shape_medoid_eq_radius_km": 0.6041278839111328,
+      "shape_medoid_radial_std_km": 0.15586747551004668,
+      "shape_medoid_axis_ratio": 1.4363508224487305,
+      "bbox_width_km": 35.88020908903086,
+      "bbox_height_km": 20.923184573186095
+    }
+  ]
+}

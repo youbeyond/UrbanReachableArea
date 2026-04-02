@@ -1,0 +1,86 @@
+﻿selection_rank,city_id,study_city,country,continent,Income_group,total_population,longitude,latitude,name,city_name,adm_name,selection_note
+1,349,Cairo,Egypt,Africa,Lower middle income,15849343.632844493,31.2525853274403,30.02860203630798,Al Khalifa,Al Khalifa,Cairo,Representative-city curated selection
+2,348,Alexandria,Egypt,Africa,Lower middle income,3728897.2129201246,29.88222758820958,31.137353121477528,Al Amreia,Al Amreia,Alexandria,Representative-city curated selection
+3,561,Casablanca,Morocco,Africa,Lower middle income,3126135.3853507,-7.5511086712955375,33.59212092588782,Casablanca,Casablanca,Casablanca,Representative-city curated selection
+4,234,Algiers,Algeria,Africa,Upper middle income,3086854.977902871,3.134968563467046,36.72776280056663,El Harrach,El Harrach,El Harrach District,Representative-city curated selection
+5,697,Tunis,Tunisia,Africa,Lower middle income,1982223.5381964473,10.190865972230847,36.831459016963514,Cité El Khadra,Cité El Khadra,Tunis,Representative-city curated selection
+6,570,Lagos,Nigeria,Africa,Lower middle income,10376371.93278012,3.285608788147658,6.593859890397796,Alimosho,Alimosho,Alimosho,Representative-city curated selection
+7,659,Johannesburg,South Africa,Africa,Upper middle income,11747545.90242899,28.12443599655519,-26.0123351742021,Johannesburg,City of Johannesburg,Midrand,Representative-city curated selection
+8,663,Cape Town,South Africa,Africa,Upper middle income,3806345.070100231,18.60331513180803,-33.96761347433794,Elsiesriver,City of Cape Town,Elsiesriver,Representative-city curated selection
+9,526,Nairobi,Kenya,Africa,Lower middle income,3632308.830225789,36.859895935250016,-1.278811276323172,Kamukunji,Kamukunji,Nairobi,Representative-city curated selection
+10,352,Addis Ababa,Ethiopia,Africa,Low income,2352373.871181395,38.755549002580686,9.001772856651897,Kirkos,Region 14,Kirkos,Representative-city curated selection
+11,308,Ouagadougou,Burkina Faso,Africa,Low income,2097462.216618355,-1.518659731819534,12.361174592791308,Kadiogo,Kadiogo,Ouagadougou,Representative-city curated selection
+12,690,Dar es Salaam,United Republic of Tanzania,Africa,Lower middle income,4080167.474918208,39.2288647749385,-6.819569371930896,Kinondoni,Kinondoni,Dar es-Salaam,Representative-city curated selection
+13,3,Abidjan,Ivory Coast,Africa,Lower middle income,3877868.5375490007,-4.007672325877176,5.367911322805673,Abidjan,Abidjan,Abidjan,Representative-city curated selection
+14,343,Kinshasa,Democratic Republic of the Congo,Africa,Low income,5498342.2267112,15.31429240340055,-4.386685558500374,Makala,Makala,Makala,Representative-city curated selection
+15,556,Bamako,Mali,Africa,Low income,3341854.722459069,-7.976627282893382,12.61802457787331,Bamako,District de Bamako,Bamako,Representative-city curated selection
+16,684,Khartoum,Sudan,Africa,Low income,1048129.39542657,32.55299435152575,15.573742658330968,Khartoum,Khartoum,Khartoum,Representative-city curated selection
+17,688,Damascus,Syria,Asia,Low income,2871135.8372703367,36.29286674549064,33.49096145086892,Madinah Dimashq,Madinah Dimashq,Al-Midan Municipality,Representative-city curated selection
+18,712,Kampala,Uganda,Africa,Low income,2402819.615884624,32.584962611319085,0.3189215134219132,Central Kampala,Central Kampala,Kampala,Representative-city curated selection
+19,1172,N'Djamena,Chad,Africa,Low income,368658.9259884662,15.076437513652428,12.12633250931818,N’Djamena,N’Djamena,N'Djamena,Representative-city curated selection
+20,1316,Sana'a,Yemen,Asia,Low income,1089760.6676660753,44.21023664782399,15.34970520632922,Sana'a,Old City,Sana'a City,Representative-city curated selection
+21,651,Riyadh,Saudi Arabia,Asia,High income,1899959.1524006673,46.73040859572384,24.68039122613132,Riyadh,Administrative unit not available,Riyadh,Representative-city curated selection
+22,1313,Dubai,United Arab Emirates,Asia,High income,125368.6278144176,55.25693215632828,25.19643496613515,Dubai,Administrative unit not available,Dubai,Representative-city curated selection
+23,454,Tehran,Iran,Asia,Upper middle income,6207218.864390783,51.28153459468714,35.71951120478555,Tehran,Tehran,Tehran,Representative-city curated selection
+24,700,Istanbul,Turkey,Asia,Upper middle income,7875217.724491072,28.82228056761448,41.04880296136059,Bagcilar,Bagcilar,Bağcılar,Representative-city curated selection
+25,656,Singapore,Singapore,Asia,High income,3743567.099349544,103.82495199669448,1.352897286697087,Singapore,Administrative unit not available,Singapore,Representative-city curated selection
+26,549,Kuala Lumpur,Malaysia,Asia,Upper middle income,6943379.1491061915,101.6275643557956,3.058847788676288,Petaling,Petaling,Subang Jaya City Council,Representative-city curated selection
+27,443,Jakarta,Indonesia,Asia,Upper middle income,24834310.01186499,106.8727828441196,-6.287747769614802,Kota Adm. Jakarta Timur,Kota Adm. Jakarta Timur,East Jakarta,Representative-city curated selection
+28,448,Surabaya,Indonesia,Asia,Upper middle income,4236404.72900218,112.6810134078561,-7.38137716654547,Sidoarjo,Sidoarjo,Sukodono,Representative-city curated selection
+29,593,Manila,Philippines,Asia,Lower middle income,14994375.44146504,121.0308462806618,14.565371226481448,National,National Capital Region,Makati,Representative-city curated selection
+30,691,Bangkok,Thailand,Asia,Upper middle income,14480324.914879708,100.539247666073,13.76614448206728,Ratthewi,Ratthewi,Bangkok,Representative-city curated selection
+31,757,Ho Chi Minh City,Vietnam,Asia,Lower middle income,10474347.44538193,106.7109547283436,10.875946557645507,Thuan An,Thuan An,Ho Chi Minh City,Representative-city curated selection
+32,755,Hanoi,Vietnam,Asia,Lower middle income,2979343.902064989,105.7989571591357,21.00749398071004,Cau Giay,Cau Giay,Hà Nội,Representative-city curated selection
+33,260,Dhaka,Bangladesh,Asia,Lower middle income,11012402.6478155,90.43797163342515,23.72117482363207,Dhaka,Dhaka,Dhaka,Representative-city curated selection
+34,582,Karachi,Pakistan,Asia,Lower middle income,11526711.040645787,67.08371651539679,24.90318835010545,Karachi East,Karachi East,Karachi Division,Representative-city curated selection
+35,587,Lahore,Pakistan,Asia,Lower middle income,7354228.353737352,74.28061517785747,31.50446643823804,Lahore,Lahore,Lahore,Representative-city curated selection
+36,537,Beirut,Lebanon,Asia,Lower middle income,3641189.727878689,35.56120183139021,33.90650245828232,Baushrieh,,Baushrieh,Representative-city curated selection
+37,515,Amman,Jordan,Asia,Lower middle income,3080495.62311531,35.97775674638059,31.96434260000808,Marka,Marka,Marka Sub-District,Representative-city curated selection
+38,309,Yangon,Myanmar,Asia,Lower middle income,2943609.026045166,96.16451074754147,16.85314683342125,Yangon West,Yangon West,Yangon City,Representative-city curated selection
+39,396,Accra,Ghana,Africa,Lower middle income,4452495.342952763,-0.1873552503938092,5.645864294070489,Ayawaso West,Ayawaso West,Accra,Representative-city curated selection
+40,237,Luanda,Angola,Africa,Lower middle income,10392809.85566161,13.31201516747471,-8.88276295719733,Viana,Viana,Municipality of Luanda,Representative-city curated selection
+41,419,Delhi,India,Asia,Lower middle income,24107376.51753903,77.23483201777233,28.595677335993887,South East,South East,Delhi,Representative-city curated selection
+42,407,Mumbai,India,Asia,Lower middle income,13801550.00778046,72.9238006646151,19.11632006690522,Mumbai Suburban,Mumbai Suburban,Mumbai,Representative-city curated selection
+43,438,Kolkata,India,Asia,Lower middle income,12185463.419671413,88.36307054026433,22.63241837659557,Baranagar,24 Parganas North,Baranagar,Representative-city curated selection
+44,16,Beijing,China,Asia,Upper middle income,21815573.16596728,116.3953820974363,39.93568801690001,Beijing,Name Unknown,Dongcheng District,Representative-city curated selection
+45,186,Shanghai,China,Asia,Upper middle income,25555036.87619729,121.4550006564113,31.13421584398052,Xuhui,,Xuhui District,Representative-city curated selection
+46,195,Chengdu,China,Asia,Upper middle income,9148567.114354849,104.05157267268828,30.68061784919535,Chengdu,Chengdu,Jinniu District,Representative-city curated selection
+47,152,Xi'an,China,Asia,Upper middle income,5952505.816985514,108.9093975007372,34.30230366857793,Xi'an,Xi'an,Weiyang District,Representative-city curated selection
+48,510,Tokyo,Japan,Asia,High income,26248409.589251615,139.6429742159301,35.69625643096767,Suginamiku,Suginamiku,Suginami,Representative-city curated selection
+49,498,Osaka,Japan,Asia,High income,9925866.40791072,135.5362872733358,34.71036337322304,Oosakasi_Miyakozimaku,Oosakasi_Miyakozimaku,Osaka,Representative-city curated selection
+50,529,Seoul,South Korea,Asia,High income,17620883.57618975,126.9109308919902,37.47610592041168,Seoul,Administrative unit not available,Seoul,Representative-city curated selection
+51,734,London,United Kingdom,Europe,High income,9089438.022636974,-0.1411512353772561,51.50179526079422,Greater London,Greater London,City of Westminster,Representative-city curated selection
+52,373,Paris,France,Europe,High income,9238052.209531011,2.354309810011851,48.83608649091893,Paris,Paris,Paris,Representative-city curated selection
+53,480,Rome,Italy,Europe,High income,2550728.165073649,12.49649630622012,41.85457910544547,Roma,Roma,Rome,Representative-city curated selection
+54,474,Milan,Italy,Europe,High income,3705954.923110385,9.124526006726423,45.572659994822125,Milano,Milano,Senago,Representative-city curated selection
+55,669,Madrid,Spain,Europe,High income,5894406.467271307,-3.681786534186948,40.38796944434998,Madrid,Madrid,Madrid,Representative-city curated selection
+56,666,Barcelona,Spain,Europe,High income,5138882.248443677,1.839475285231692,41.37829799737024,Barcelona,Barcelona,Alt Penedès,Representative-city curated selection
+57,395,Berlin,Germany,Europe,High income,2483498.930262948,13.41517565968411,52.50111604695307,Berlin,Area without administration at 2nd level,Berlin,Representative-city curated selection
+58,614,Moscow,Russia,Europe,High income,12649527.211941373,37.61735319120949,55.73644904788497,Moscow,Administrative unit not available,Moscow,Representative-city curated selection
+59,611,Saint Petersburg,Russia,Europe,High income,2493662.57450568,30.35610028297117,59.88258510593026,Saint Petersburg,Administrative unit not available,Saint Petersburg,Representative-city curated selection
+60,600,Warsaw,Poland,Europe,High income,1506450.694293796,20.987036461119935,52.22319138284966,Warszawa,Warszawa,Warsaw,Representative-city curated selection
+61,610,Bucharest,Romania,Europe,High income,1764709.368332252,26.0852693170083,44.433334465531,Bucharest,,Bucharest,Representative-city curated selection
+62,567,Amsterdam,Netherlands,Europe,High income,1277385.50307378,4.789498089304047,52.36121236545414,Amsterdam,Administrative unit not available,Amsterdam,Representative-city curated selection
+63,399,Athens,Greece,Europe,High income,2833254.140861758,23.718400379847,38.00462178610844,Attikis,Attikis,Athens,Representative-city curated selection
+64,606,Lisbon,Portugal,Europe,High income,1677532.5890758587,-9.22358288910892,38.781915778292685,Amadora,Amadora,Amadora,Representative-city curated selection
+65,914,New York,United States of America,North America,High income,6227066.744542059,-73.47191814290835,40.75896142743334,Nassau,Nassau,Town of Oyster Bay,Representative-city curated selection
+66,777,Los Angeles,United States of America,North America,High income,14494980.73693387,-117.9055906955823,33.95922031274227,Los Angeles,Los Angeles,Los Angeles County,Representative-city curated selection
+67,834,Chicago,United States of America,North America,High income,7138892.179946209,-87.97322267981582,41.87209750663112,DuPage,DuPage,Villa Park,Representative-city curated selection
+68,968,Houston,United States of America,North America,High income,5504593.423813893,-95.41206621838192,29.787615465114367,Harris,Harris,Houston,Representative-city curated selection
+69,798,Miami,United States of America,North America,High income,5109250.183884124,-80.24758455635614,26.16663192359292,Miami,Miami,Lauderhill,Representative-city curated selection
+70,771,Phoenix,United States of America,North America,High income,3805396.2383731,-112.00428049914568,33.4858134246346,Maricopa,Maricopa,Phoenix,Representative-city curated selection
+71,318,Toronto,Canada,North America,High income,6234146.016680278,-79.53779960402753,43.662860411991915,Toronto,Toronto,Toronto,Representative-city curated selection
+72,315,Montreal,Canada,North America,High income,2412646.284221763,-73.72791058925714,45.580582506878926,Laval,Laval,Laval (administrative region),Representative-city curated selection
+73,1014,Mexico City,Mexico,North America,Upper middle income,16660645.1546618,-99.10606276374588,19.4685532993971,Gustavo A. Madero,Gustavo A. Madero,Mexico City,Representative-city curated selection
+74,286,Sao Paulo,Brazil,South America,Upper middle income,17071725.78829701,-46.59085470151956,-23.56274753074194,Sao Paulo,Sao Paulo,São Paulo,Representative-city curated selection
+75,283,Rio de Janeiro,Brazil,South America,Upper middle income,7804262.463105057,-43.40344599793782,-22.827716382322215,Rio De Janeiro,Rio De Janeiro,Rio de Janeiro,Representative-city curated selection
+76,332,Bogota,Colombia,South America,Upper middle income,7338248.469779696,-74.11790806505331,4.638821630764132,"Bogotá, D.C.","Bogotá, D.C.",Bogota,Representative-city curated selection
+77,592,Lima,Peru,South America,Upper middle income,7223543.848207813,-77.01229553781974,-12.00499900633828,Lima,Lima,Lima,Representative-city curated selection
+78,330,Santiago,Chile,South America,High income,5474331.494131487,-70.66084240492465,-33.47747228312618,Santiago,Santiago,Provincia de Santiago,Representative-city curated selection
+79,239,Buenos Aires,Argentina,South America,Upper middle income,11434894.47137188,-58.537612215559164,-34.645383126553405,Tres de Febrero,Tres de Febrero,Ciudadela,Representative-city curated selection
+80,346,Quito,Ecuador,South America,Upper middle income,1655932.7433531913,-78.48132753840822,-0.1776240091355093,Distrito Metropolitano De Quito,Distrito Metropolitano De Quito,Quito,Representative-city curated selection
+81,347,Guayaquil,Ecuador,South America,Upper middle income,1427244.695293288,-79.92020830464476,-2.154195362819331,Guayaquil,Guayaquil,Guayaquil,Representative-city curated selection
+82,590,Asuncion,Paraguay,South America,Upper middle income,903979.1868906568,-57.57415289116268,-25.30672083255713,Asuncion,Asuncion,Asuncion,Representative-city curated selection
+83,252,Sydney,Australia,Oceania,High income,2652890.912414396,151.0061833554303,-33.85361827924102,Parramatta,Parramatta (C),Sydney,Representative-city curated selection
+84,248,Melbourne,Australia,Oceania,High income,2861553.891239245,145.0372274495708,-37.84512658153268,Stonnington,Stonnington (C),Melbourne,Representative-city curated selection
+85,2,Auckland,New Zealand,Oceania,High income,909751.1931391944,174.7988234440994,-36.92734334846933,Auckland,Auckland,Maungakiekie-Tāmaki,Representative-city curated selection

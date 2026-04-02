@@ -1,0 +1,104 @@
+{
+  "city_id": 23,
+  "assumption": "15 min was represented as 900 cost units, following the notebook's 10 min = 600 setting.",
+  "feature_definition": {
+    "replaced_compactness_with": "Radial uniformity variance(r(theta))",
+    "radial_bins": 72,
+    "note": "r(theta) was approximated from the farthest reachable cell in each angular bin around the origin."
+  },
+  "full_point_processing": {
+    "valid_origin_count_inside_boundary": 364939,
+    "max_cost": 900.0,
+    "features_loaded_from": "F:\\GlobalReachableArea\\city_23_fullpoint_radial_features.npz"
+  },
+  "clustering": {
+    "method": "MiniBatchKMeans on streaming-extracted shape features plus origin coordinates, followed by raster majority smoothing",
+    "spatial_feature_weight": 1.35,
+    "candidate_k_results": [
+      {
+        "k": 2,
+        "silhouette": 0.1838287115097046,
+        "min_cluster_share": 0.38905
+      },
+      {
+        "k": 3,
+        "silhouette": 0.11997280269861221,
+        "min_cluster_share": 0.19535
+      },
+      {
+        "k": 4,
+        "silhouette": 0.12682965397834778,
+        "min_cluster_share": 0.09275
+      },
+      {
+        "k": 5,
+        "silhouette": 0.1401854306459427,
+        "min_cluster_share": 0.08865
+      }
+    ],
+    "selected_k": 2,
+    "majority_smoothing_iterations": 2,
+    "majority_window_radius": 1,
+    "minority_neighbor_fraction": 0.56
+  },
+  "outputs": {
+    "cluster_stage_json": "F:\\GlobalReachableArea\\city_23_fullpoint_radial_cluster_stage.json",
+    "partition_tif": "F:\\GlobalReachableArea\\city_23_fullpoint_radial_partitions.tif",
+    "summary_json": "F:\\GlobalReachableArea\\city_23_fullpoint_radial_clusters.json",
+    "map_png": "F:\\GlobalReachableArea\\city_23_fullpoint_radial_medoids_map.png"
+  },
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "cell_count": 212333,
+      "cell_share": 0.5818314841658468,
+      "mean_equivalent_radius_km": 0.6744615435600281,
+      "mean_radial_variance_m2": 12676.9833984375,
+      "mean_radial_std_km": 0.11259211072911592,
+      "mean_axis_ratio": 1.202423095703125,
+      "mean_sector_var": 0.009410575032234192,
+      "mean_reach_cells": 1894.927307578191,
+      "mean_orientation_deg": 11.844833976236433,
+      "bbox_width_km": 25.86261010903085,
+      "bbox_height_km": 20.17394586831052,
+      "medoid_idx": 217603,
+      "medoid_row": 680,
+      "medoid_col": 1038,
+      "medoid_x": 733966.4804643104,
+      "medoid_y": 2882561.5367808104,
+      "medoid_area_km2": 1.497726321220398,
+      "medoid_eq_radius_km": 0.690464437007904,
+      "medoid_radial_variance_m2": 7982.1630859375,
+      "medoid_radial_std_km": 0.08934295207758416,
+      "medoid_axis_ratio": 1.3528791666030884
+    },
+    {
+      "cluster_id": 1,
+      "cell_count": 152606,
+      "cell_share": 0.4181685158341531,
+      "mean_equivalent_radius_km": 0.5516725182533264,
+      "mean_radial_variance_m2": 21568.923828125,
+      "mean_radial_std_km": 0.14686362322959692,
+      "mean_axis_ratio": 1092.3646240234375,
+      "mean_sector_var": 0.02487185224890709,
+      "mean_reach_cells": 1302.7784163139063,
+      "mean_orientation_deg": -20.31343652081694,
+      "bbox_width_km": 39.2101588884769,
+      "bbox_height_km": 21.644673696399202,
+      "medoid_idx": 70121,
+      "medoid_row": 378,
+      "medoid_col": 731,
+      "medoid_x": 725447.358894061,
+      "medoid_y": 2890941.91044275,
+      "medoid_area_km2": 0.8578237295150757,
+      "medoid_eq_radius_km": 0.5225454568862915,
+      "medoid_radial_variance_m2": 16787.892578125,
+      "medoid_radial_std_km": 0.12956810015634637,
+      "medoid_axis_ratio": 1.849316954612732
+    }
+  ],
+  "visualization": {
+    "display_note": "Each medoid reachable shape was enlarged for readability while remaining centered on its geographic medoid origin.",
+    "color_count": 2
+  }
+}

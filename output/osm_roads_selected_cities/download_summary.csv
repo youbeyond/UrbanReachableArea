@@ -1,0 +1,84 @@
+﻿city_id,study_city,status,road_count
+1316,Sana'a,"error: Tile request failed after retries: 44.2603371,15.2891759,44.2891960,15.3203514",0
+1172,N'Djamena,"error: Tile request failed after retries: 14.9458732,12.0924597,15.0081610,12.1617129",0
+1313,Dubai,"error: Tile request failed after retries: 55.2546222,25.2275462,55.3204616,25.3065797",0
+347,Guayaquil,"error: Tile request failed after retries: -80.0136106,-2.1316128,-79.9752794,-2.0982765",0
+309,Yangon,"error: HTTPSConnectionPool(host='api.openstreetmap.org', port=443): Max retries exceeded with url: /api/0.6/map?bbox=96.0139186%2C16.8666918%2C96.0889935%2C16.9417831 (Caused by ProxyError('Unable to connect to proxy', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)))",0
+308,Ouagadougou,"error: Tile request failed after retries: -1.6902854,12.4199457,-1.6247182,12.4900393",0
+352,Addis Ababa,"error: Tile request failed after retries: 38.7341140,8.9767624,38.7733567,9.0144700",0
+556,Bamako,"error: Tile request failed after retries: -8.1273377,12.5424865,-8.0630074,12.6178046",0
+755,Hanoi,"error: Tile request failed after retries: 105.7135927,21.0261580,105.7535915,21.0647291",0
+526,Nairobi,"error: Tile request failed after retries: 36.7034823,-1.3408454,36.7222907,-1.3242815",0
+690,Dar es Salaam,"error: Tile request failed after retries: 39.0995640,-6.9817277,39.1160030,-6.9640731",0
+3,Abidjan,"error: Tile request failed after retries: -4.1686195,5.4240971,-4.0994866,5.4903666",0
+343,Kinshasa,"error: Tile request failed after retries: 15.1361301,-4.3173164,15.2085262,-4.2506537",0
+590,Asuncion,"error: Tile request failed after retries: -57.7226282,-25.3200092,-57.6552716,-25.2511190",0
+332,Bogota,"error: Tile request failed after retries: -74.2296132,4.5143858,-74.1968333,4.5530186",0
+684,Khartoum,"error: Tile request failed after retries: 32.4129651,15.3511691,32.4872153,15.4288722",0
+712,Kampala,"error: Tile request failed after retries: 32.4002495,0.2031180,32.4750295,0.2779676",0
+656,Singapore,"error: Tile request failed after retries: 103.5730762,1.3672962,103.6527735,1.4418109",0
+260,Dhaka,"error: Tile request failed after retries: 90.3023054,23.7315391,90.3389552,23.7713416",0
+346,Quito,"error: Tile request failed after retries: -78.5450037,-0.2731249,-78.4668022,-0.2031040",0
+688,Damascus,"error: Tile request failed after retries: 36.3212401,33.5168938,36.3591833,33.5503968",0
+237,Luanda,"error: Tile request failed after retries: 13.0890587,-9.0578168,13.1629739,-8.9867673",0
+582,Karachi,"error: Tile request failed after retries: 66.9131613,24.8831764,66.9818602,24.9621655",0
+561,Casablanca,exists,59930
+537,Beirut,"error: Tile request failed after retries: 35.4549588,33.7871856,35.4925750,33.8263331",0
+700,Istanbul,"error: Tile request failed after retries: 28.5847435,41.0302780,28.6639404,41.0953847",0
+407,Mumbai,"error: Tile request failed after retries: 72.7374652,19.2165848,72.8075050,19.2910474",0
+348,Alexandria,"error: Tile request failed after retries: 29.6909628,31.1393445,29.7681511,31.2097189",0
+570,Lagos,"error: Tile request failed after retries: 3.0727820,6.5765699,3.0914242,6.5952791",0
+330,Santiago,"error: Tile request failed after retries: -70.8988594,-33.7110405,-70.8204836,-33.6386692",0
+610,Bucharest,"error: Tile request failed after retries: 25.7924908,44.2067762,25.8719866,44.2786898",0
+600,Warsaw,"error: Tile request failed after retries: 20.6915591,52.0946949,20.7302112,52.1342185",0
+234,Algiers,"error: Tile request failed after retries: 2.7827446,36.7087904,2.8607094,36.7874839",0
+2,Auckland,"error: Tile request failed after retries: 174.4988100,-36.8082601,174.5695162,-36.7358824",0
+697,Tunis,"error: Tile request failed after retries: 9.9130615,36.8918920,9.9877817,36.9623408",0
+651,Riyadh,"error: Tile request failed after retries: 46.5371113,24.8199029,46.6148993,24.8981931",0
+438,Kolkata,"error: Tile request failed after retries: 88.1881688,22.8872277,88.2621635,22.9589940",0
+592,Lima,"error: Tile request failed after retries: -77.1538825,-12.2849585,-77.0768189,-12.2088721",0
+567,Amsterdam,"error: Tile request failed after retries: 4.5047974,52.2488370,4.5240824,52.2663166",0
+611,Saint Petersburg,"error: Tile request failed after retries: 29.9387220,59.8454374,30.0150147,59.9171566",0
+606,Lisbon,"error: Tile request failed after retries: -9.5404488,38.6276985,-9.4680189,38.7073926",0
+448,Surabaya,"error: Tile request failed after retries: 112.4008533,-7.5080656,112.4365389,-7.4683656",0
+399,Athens,"error: Tile request failed after retries: 23.3317989,38.0484009,23.4044527,38.1258060",0
+663,Cape Town,"error: Tile request failed after retries: 18.3019723,-34.0199717,18.3773314,-33.9469453",0
+480,Rome,"error: Tile request failed after retries: 12.1247058,41.5939275,12.1967590,41.6642530",0
+396,Accra,"error: Tile request failed after retries: -0.3598870,5.4917618,-0.3410759,5.5116445",0
+252,Sydney,"error: Tile request failed after retries: 150.7300196,-34.0644980,150.7666309,-34.0283131",0
+283,Rio de Janeiro,"error: Tile request failed after retries: -43.7120673,-22.7376520,-43.6939530,-22.7187052",0
+454,Tehran,"error: Tile request failed after retries: 50.9604605,35.7077336,51.0394825,35.7826155",0
+395,Berlin,"error: Tile request failed after retries: 12.9481081,52.3268973,12.9873756,52.3652104",0
+1014,Mexico City,"error: Tile request failed after retries: -99.3985121,19.3881849,-99.3217875,19.4632144",0
+593,Manila,"error: Tile request failed after retries: 120.7409203,14.2104041,120.8141193,14.2854837",0
+315,Montreal,"error: Tile request failed after retries: -74.1349632,45.4322620,-74.1161006,45.4499649",0
+757,Ho Chi Minh City,"error: Tile request failed after retries: 106.4801342,10.6930353,106.5534304,10.7675521",0
+587,Lahore,"error: Tile request failed after retries: 74.1784594,31.4915221,74.2556577,31.5691865",0
+152,Xi'an,"error: Tile request failed after retries: 108.6308445,34.3143951,108.7063020,34.3914085",0
+474,Milan,"error: Tile request failed after retries: 8.6662197,45.3589687,8.7398147,45.4320451",0
+286,Sao Paulo,"error: Tile request failed after retries: -46.9038182,-23.6226443,-46.8283317,-23.5457858",0
+515,Amman,"error: Tile request failed after retries: 35.8256332,31.9019291,35.8622835,31.9380531",0
+549,Kuala Lumpur,"error: Tile request failed after retries: 101.2961149,2.9605572,101.3672840,3.0370395",0
+239,Buenos Aires,"error: Tile request failed after retries: -58.9520976,-34.3880910,-58.8783403,-34.3118202",0
+349,Cairo,"error: Tile request failed after retries: 30.7931288,29.9044019,30.8723149,29.9830066",0
+195,Chengdu,"error: Tile request failed after retries: 103.5755377,30.5387162,103.6501097,30.6146177",0
+691,Bangkok,"error: Tile request failed after retries: 100.1127726,13.8366529,100.1859782,13.9125766",0
+914,New York,"error: Tile request failed after retries: -74.0887263,40.6116078,-74.0698177,40.6303912",0
+248,Melbourne,"error: Tile request failed after retries: 144.5074075,-37.6903928,144.5471401,-37.6531919",0
+498,Osaka,"error: Tile request failed after retries: 135.0892606,34.6497981,135.1086295,34.6687328",0
+771,Phoenix,"error: Tile request failed after retries: -112.5245436,33.3709276,-112.4474418,33.4452259",0
+373,Paris,"error: Tile request failed after retries: 1.8222211,48.5288833,1.8994012,48.6054343",0
+529,Seoul,"error: Tile request failed after retries: 126.4986763,37.2705467,126.5378244,37.3089307",0
+669,Madrid,"error: Tile request failed after retries: -4.1389094,40.3461852,-4.0620734,40.4231710",0
+443,Jakarta,"error: Tile request failed after retries: 106.3595923,-6.4027942,106.4366940,-6.3235856",0
+734,London,"error: Tile request failed after retries: -0.8450966,51.2568970,-0.8256933,51.2748678",0
+186,Shanghai,"error: Tile request failed after retries: 120.9300361,31.4143088,121.0091894,31.4912608",0
+614,Moscow,"error: Tile request failed after retries: 36.9725981,55.5767354,37.0486828,55.6503022",0
+798,Miami,"error: Tile request failed after retries: -80.4914799,25.5542007,-80.4521117,25.5925875",0
+510,Tokyo,"error: Tile request failed after retries: 139.1756988,35.3140820,139.2535025,35.3933164",0
+419,Delhi,"error: Tile request failed after retries: 76.9554104,28.6043687,77.0307995,28.6822148",0
+659,Johannesburg,"error: Tile request failed after retries: 27.7623824,-26.3251991,27.8369595,-26.2462153",0
+834,Chicago,"error: Tile request failed after retries: -88.5716778,41.6243469,-88.4919204,41.7013826",0
+16,Beijing,"error: Tile request failed after retries: 115.6767278,40.0943352,115.7524836,40.1737836",0
+968,Houston,"error: Tile request failed after retries: -95.9106809,29.3821987,-95.8321981,29.4593667",0
+666,Barcelona,"error: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",0

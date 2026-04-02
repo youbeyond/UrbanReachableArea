@@ -1,0 +1,10 @@
+numpy
+matplotlib
+rasterio
+geopandas
+scikit-learn
+tqdm
+numba
+jupyter
+ipykernel
+threadpoolctl

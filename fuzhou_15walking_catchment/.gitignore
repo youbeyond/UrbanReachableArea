@@ -1,0 +1,6 @@
+.runtime/
+.venv/
+.wheelhouse/
+.cache/
+.jupyter/
+work/local_python_env_validation_report.json
